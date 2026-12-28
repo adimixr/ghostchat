@@ -1,0 +1,5 @@
+/bin/
+/ghostchat
+/ghostchat.exe
+*.log
+/dist/

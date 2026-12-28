@@ -1,0 +1,80 @@
+GHOSTCHAT: HOW TO USE
+=====================
+
+GhostChat is a private chat program. There is no account, no sign-up and no
+server: your computer talks directly to your friends' computers. Messages are
+encrypted, and nothing is saved. When you close it, the chat is gone.
+
+
+1. OPEN GHOSTCHAT
+-----------------
+Windows:  Double-click  ghostchat.exe
+          If you see "Windows protected your PC", click "More info", then
+          "Run anyway". If Windows Firewall asks, click "Allow".
+
+Mac:      Double-click  "Start GhostChat.command"
+          If your Mac says it can't be opened: open System Settings >
+          Privacy & Security, scroll down, click "Open Anyway", then
+          double-click it again.
+
+Linux:    Double-click  start-ghostchat.sh  (or run ./ghostchat in a terminal)
+
+A window opens with three choices:  1 Start a room,  2 Join a room,  3 Help.
+
+
+2. START A ROOM  (you are inviting people)
+------------------------------------------
+Type 1 and press Enter. GhostChat asks for:
+   - a room name: press Enter to use the one it suggests
+   - your name
+   - a passphrase: press Enter to use the strong one it suggests
+
+You then see two things to send your friends:
+   INVITE      a line like  family@12D3KooW.../a3f
+               (it is already copied, so you can just paste it)
+   PASSPHRASE  e.g.  maple-river-cloud-tiger-42
+
+Send them in DIFFERENT apps if you can, for example the invite by text
+message and the passphrase by phone call. Press Enter to open the chat.
+
+
+3. JOIN A ROOM  (someone invited you)
+-------------------------------------
+Type 2 and press Enter, then:
+   - paste the invite (right-click to paste, or Ctrl+V)
+   - type or paste the passphrase. You won't see it as you type; that is
+     normal. GhostChat tells you straight away if it is wrong.
+   - type your name
+
+
+4. CHAT
+-------
+Type a message and press Enter. Under your messages you will see:
+   waiting to send   nobody has received it yet; it goes out automatically
+                     as soon as someone connects
+   ✓ delivered       someone received it
+
+The panel on the right shows who is here and how you are connected:
+   same network   on the same Wi-Fi as you (fastest)
+   direct         connected over the internet
+   via relay      connected through a helper server (still fully encrypted)
+
+Useful keys and commands:
+   ↑ ↓            scroll through the chat
+   Tab            show or hide the people panel
+   /invite        show the invite again (and copy it)
+   /name Sam      change your name
+   /help          everything else
+   Ctrl+C twice   leave. The chat is erased from your computer.
+
+
+NOTHING HAPPENING?
+------------------
+ * Over the internet, the first connection can take up to 2 minutes.
+   On the same Wi-Fi it takes a few seconds.
+ * The other person must have GhostChat open in the same room.
+ * Windows: if the firewall asked, you need to click "Allow".
+ * No internet at all? People on the same Wi-Fi or phone hotspot can still
+   chat with each other.
+ * Want to try it alone? Open GhostChat twice on the same computer, start a
+   room in one window and join it from the other.
