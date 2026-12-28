@@ -4,6 +4,8 @@
 
 It works over the internet, and also **without internet** between people on the same Wi-Fi or phone hotspot.
 
+**[⬇ Download GhostChat](https://github.com/adimixr/ghostchat/releases/latest)** for Windows, Mac or Linux. Nothing to install: unzip it and open it.
+
 ---
 
 ## Quick start
@@ -87,7 +89,9 @@ Other commands: `/invite` (show and copy the invite again), `/name Sam` (change 
 
 ## Sharing GhostChat with friends
 
-Build ready-to-send downloads for every kind of computer:
+The easiest way: send friends the link to the **[latest release](https://github.com/adimixr/ghostchat/releases/latest)** and they pick the zip for their computer.
+
+To build the same zips yourself:
 
 ```bash
 go run ./tools/package
